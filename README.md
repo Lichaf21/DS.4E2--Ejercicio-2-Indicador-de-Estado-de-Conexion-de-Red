@@ -13,4 +13,5 @@ El razonamiento de la solucion fue el siguiente:
 
 Con esta estructura se logra desacoplar totalmente la supervision de la red de las interfaces de usuario, permitiendo agregar nuevos indicadores visuales sin modificar el monitor central.
 
-![Uploading image.png…]()
+<img width="851" height="572" alt="image" src="https://github.com/user-attachments/assets/11fd3ea0-3714-4732-8c42-52a08a33ed0d" />
+
